@@ -8,7 +8,7 @@ I will be using a general function in order to receive and assess user input. Ei
 The main function used to assess the user's data will be iterated throughout the code, reused again and again for every user input. Each response and assessment of the user's input will only be run if it meets certain requirements. A positive response will only be displayed if the user rates the pictures positively and vis versa. 
 
 # Output
-The Outputs will all be visual-based, with the final grade being textually informing the user of their calculated score. 
+The Outputs will all be visual-based, with the final grade being textually informing the user of their calculated score. They will be notified with a notification of their score, quickly followed by an update of the page, now displaying their score in a space reserved to display the user's score.
 
 # Written Response
 
