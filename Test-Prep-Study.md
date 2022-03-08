@@ -1,6 +1,6 @@
 # Unit 5 Notes
 
-### 5.1 Notes
+## 5.1 Notes
 
 * Drones
 >*  Used for search, rescue, Ariel photography and hobbies
@@ -35,7 +35,7 @@
 2. Dopamine Issues
 > I think the issues discussed above are genuine issues that need to be addressed. I think addiction is something that is way to often viewed as a choice, instead of the health concern that it really is. Addiction applies to more than drugs, and just like drug addicts, victims of addiction need help, not consequences. They need resources to better themselves, and the space to voice their struggle without judgement.
 
-### 5.2 Notes
+## 5.2 Notes
 
 * Digital divide
 > * Not everyone has equal access to technology
@@ -44,15 +44,41 @@
 > * Why
 > > * Factors include
 > > > * Socioeconomic status, geography, education, nationality, religion, and ethnicity 
-> * Some people like the amish choose not to use technology 
+> * Some people like the Amish choose not to use technology 
 > * In the start of the pandemic 90,000 children in new jerseybdidnt have access to computers cspable of distance learning
 
 ***
 
 1. Digital Empowerment
-> * people can empower themselves in the digital world by taking ownership of their space. By blocking those who cross boundaries, and by utilizing privacy features provided
+> * People can empower themselves in the digital world by taking ownership of their space. By blocking those who cross boundaries, and by utilizing privacy features provided
 > * You can empower others by educating them on features build into social media to keep them safe. By teaching them the mechanics behind owning your space, and basic online safety
 > * I haven't personally encountered any red tape that has come between myself and digital empowerment. But nothing is perfect so I'm sure it exists
+
+## 5.3 Notes
+
+* Bias
+> * Humans are error-prone
+> * As well as biased
+> > * Which leads to the creation of biased programs
+> > * People’s ignorance can be seen through their code, with their beliefs influencing their algorithms
+* Tiktok
+> * Does use purposeful exclusion seen in their algorithm
+> * People with identities that are controversial can become silenced in order to please a larger audience
+> > * Unfortunately, many companies in order to market to the broadest audience end up silencing minority voices because of how political they are
+* Voice Command 
+> * Digital assistants have struggled with understanding accents or children
+> > * I don't think this was purposeful
+> > * However I believe it was due to lacking a diverse test team which was most likely due to bias, or best case convince, however, the issue of one group being more convenient is most likely indicative of a larger issue
+* Netflix
+> * I am not currently aware of any harmful effects of their algorithm
+> * I believe it just genuinely caters content that it figures you like 
+
+
+## 5.4 Notes
+
+### 5.5 Notes
+
+### 5.6 Notes
 
 
 
