@@ -35,4 +35,24 @@
 2. Dopamine Issues
 > I think the issues discussed above are genuine issues that need to be addressed. I think addiction is something that is way to often viewed as a choice, instead of the health concern that it really is. Addiction applies to more than drugs, and just like drug addicts, victims of addiction need help, not consequences. They need resources to better themselves, and the space to voice their struggle without judgement.
 
+### 5.2 Notes
+
+* Digital divide
+> * Not everyone has equal access to technology
+> * Some countries restrict access
+> > * Not everyone has complete free access to information avaliable on the internet
+> * Why
+> > * Factors include
+> > > * Socioeconomic status, geography, education, nationality, religion, and ethnicity 
+> * Some people like the amish choose not to use technology 
+> * In the start of the pandemic 90,000 children in new jerseybdidnt have access to computers cspable of distance learning
+
+***
+
+1. Digital Empowerment
+> * people can empower themselves in the digital world by taking ownership of their space. By blocking those who cross boundaries, and by utilizing privacy features provided
+> * You can empower others by educating them on features build into social media to keep them safe. By teaching them the mechanics behind owning your space, and basic online safety
+> * I haven't personally encountered any red tape that has come between myself and digital empowerment. But nothing is perfect so I'm sure it exists
+
+
 
