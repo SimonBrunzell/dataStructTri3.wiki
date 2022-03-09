@@ -73,8 +73,36 @@
 > * I am not currently aware of any harmful effects of their algorithm
 > * I believe it just genuinely caters content that it figures you like 
 
-
 ## 5.4 Notes
+
+* Crowdsourcing
+> * Allowing for reach beyond your community
+> * Which helps reduce computer bias
+> * Allows to obtain shared information
+> * And participate in distributed computing
+
+* Evidence
+> * Allows for a mass collection of information
+> > * Some of which can be wrong
+> > * However these errors are often called out by self policing 
+
+* Covid
+> * By crowdsourcing you can easily gain a full understanding of how covid has effected the country as a whole
+> * Which allows us to make informed decisions, backed by science
+> > * Including mask mandates and other policies
+* Obtaining data
+> * Personal experience
+> > * We have experienced crowdsourcing through our use of API's
+> > * Github allows allows for crowdsourcing
+> > > * Forking our code from our teachers in an example
+> > > * Or exchanging code with fellow students
+
+***
+
+1. Crowdsource ideas 
+> with 150 students this provides a lot of creativity and a lot of differing avenues of problem solving. By giving all 150 students a problem to solve and then giving them the time to all come up with their own solutions. We could then combine all of these ideas into a cohesive and efficient solution. Taking the best parts out of all of our ideas
+2. Del Norte Crowdsourcing
+> Because our project is based on the needs of del norte students. By gaining input from students here we could learn what they wished we prioritized or what change they would like to see in our program. They could give great insight into what changes they wish to see in our front end. But also features they wish we would implement which could influence our back-end as well. 
 
 ### 5.5 Notes
 
