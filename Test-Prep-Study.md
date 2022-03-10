@@ -106,6 +106,44 @@
 
 ### 5.5 Notes
 
+* Cost of Free
+> * Qualcomm
+> > * Makes their profit based off of patents
+> > * Wants all derivative work to require a Royalty program payment
+> > > * Anyone who uses the idea or patent must pay royalties 
+> * GPL
+>>  * General Public License 
+>>  * Any work based on it is free
+>>  * And code should be shared 
+>>  * can limit your right to profit off of your creations bc they weren't completely original and based off of someone else's work 
+> * Black Duck Software 
+> > * An SCA
+> >>  * software composition analysis 
+>>  * Helps teams manage security quality and license compliance 
+> > > * Due to risks that arise from open source and third party code
+> * It's important to recognize the license of any code you are "borrowing" bc it could end up costing billions in business 
+* Creative commons
+> * A pathway to a license
+> * Determining what kind of license you want?
+> > * Do I want to allow commercial use or not?
+> > * Do I want to allow derivative works or not?
+> > * Do I want to require all code to be shared?
+* Open Source MIT License
+> * A license in which credit needs to be given
+> * But they do not need to share usage
+> * It will come with
+> > * A read me
+> > * EULA
+> > > * End User License Agreement
+* Open Source GPL License
+> * Requires sharing all source code associated with the GPL
+> * Sometimes code needs to be broken up, in order to preserve patents, and ownership,
+> > * Put together it could be considered not theirs
+* Legality and Ethics
+> * Comply with terms of License & cite sources
+> * Using code in class, usually isn’t an issue, because its for educational purposes
+
+
 ### 5.6 Notes
 
 
