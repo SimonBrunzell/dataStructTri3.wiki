@@ -104,7 +104,7 @@
 2. Del Norte Crowdsourcing
 > Because our project is based on the needs of del norte students. By gaining input from students here we could learn what they wished we prioritized or what change they would like to see in our program. They could give great insight into what changes they wish to see in our front end. But also features they wish we would implement which could influence our back-end as well. 
 
-### 5.5 Notes
+## 5.5 Notes
 
 * Cost of Free
 > * Qualcomm
