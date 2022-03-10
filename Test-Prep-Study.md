@@ -144,7 +144,38 @@
 > * Using code in class, usually isn’t an issue, because its for educational purposes
 
 
-### 5.6 Notes
+## 5.6 Notes
+
+* Safe Computing
+> * PII
+> > * Personal identifiable information
+> > * any data that could potentially identify a specific individual
+> * PII considerations
+> > * Safer options 
+> > > * Name, picture, high school attended, college attended, credit report
+> > * Gray Area
+> > > * Birthdate, place of birth, street address, phone number, drivers license number
+> > * NO!!!
+> > > * Credential for access, two factor authentication, SS#, tax records
+> * Dangers
+> > * Malware
+> > > * Is often sent through emails, and are installed after clicking on an attachment
+> * Fishing
+> > * When unknown sources entice you into responding
+> > > * Like “click here for $500”
+> > * In order to impersonate an official source asking for login information
+> * Saftey Precautions
+> > * Two factor authentication
+> > * Requiring a code that has been texted or ematled to you
+> > * Or biometrics 
+> > * All ontop of a secure password
+> * Symetric encryption
+> > * Where only one key can encypt and decrypt personal information
+> * Asymetric Cryptography (public key cryptography)
+> > * A process that uses a pair of related keys, on private and one public
+> > * to encrypt and decrypt a message and protect it from unauthorized access or use.
+
+
 
 
 
