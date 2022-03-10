@@ -175,6 +175,15 @@
 > > * A process that uses a pair of related keys, on private and one public
 > > * to encrypt and decrypt a message and protect it from unauthorized access or use.
 
+***
+> I have seen my name on my about me page. Which has contained a fair amount of personal information. Information like our age, our interests, and groups we are a part of, as well as our age and pictures of ourselves.
+> I feel fairly comfortable With my PII exposure due to the fact that I didn't share any information that could pose a threat to my safety or anything that's not able to be found with minimal work. I didn't share my street address, phone number, or tax records things that would be genuinely exposing. 
+> A good password can be generated randomly that way someone can't figure it out simply by knowing you personally. A good password is also lengthier in length. A single word or short string of numbers is not secure. 
+> > Another step that can assist in authentication is two-step authentication. Requiring a second password that is sent to a separate device. That no one else has access to.
+> Symmetric encryption is encrypted and decrypted with the same key. However asymmetric encryption is encrypted with one key and decrypted with another.
+> A phasing scheme I learned the hard way was when my grandmother used to play these sketchy "Facebook" prize game. Where you spun a wheel to win a prize, however of course you needed to log in to claim your prize. Many other schemes consist of luring people in with flashy items and then using people's materialistic desires to fog over their common sense and deliver PII.
+
+
 
 
 
