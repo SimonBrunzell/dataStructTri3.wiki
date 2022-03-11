@@ -1,6 +1,6 @@
 # Unit 5 Notes
 
-## 5.1 Notes
+# 5.1 Notes
 
 * Drones
 >*  Used for search, rescue, Ariel photography and hobbies
@@ -35,7 +35,7 @@
 2. Dopamine Issues
 > I think the issues discussed above are genuine issues that need to be addressed. I think addiction is something that is way to often viewed as a choice, instead of the health concern that it really is. Addiction applies to more than drugs, and just like drug addicts, victims of addiction need help, not consequences. They need resources to better themselves, and the space to voice their struggle without judgement.
 
-## 5.2 Notes
+# 5.2 Notes
 
 * Digital divide
 > * Not everyone has equal access to technology
@@ -54,7 +54,7 @@
 > * You can empower others by educating them on features build into social media to keep them safe. By teaching them the mechanics behind owning your space, and basic online safety
 > * I haven't personally encountered any red tape that has come between myself and digital empowerment. But nothing is perfect so I'm sure it exists
 
-## 5.3 Notes
+# 5.3 Notes
 
 * Bias
 > * Humans are error-prone
@@ -73,7 +73,7 @@
 > * I am not currently aware of any harmful effects of their algorithm
 > * I believe it just genuinely caters content that it figures you like 
 
-## 5.4 Notes
+# 5.4 Notes
 
 * Crowdsourcing
 > * Allowing for reach beyond your community
@@ -104,7 +104,7 @@
 2. Del Norte Crowdsourcing
 > Because our project is based on the needs of del norte students. By gaining input from students here we could learn what they wished we prioritized or what change they would like to see in our program. They could give great insight into what changes they wish to see in our front end. But also features they wish we would implement which could influence our back-end as well. 
 
-## 5.5 Notes
+# 5.5 Notes
 
 * Cost of Free
 > * Qualcomm
@@ -144,7 +144,7 @@
 > * Using code in class, usually isn’t an issue, because its for educational purposes
 
 
-## 5.6 Notes
+# 5.6 Notes
 
 * Safe Computing
 > * PII
@@ -177,10 +177,15 @@
 
 ***
 > I have seen my name on my about me page. Which has contained a fair amount of personal information. Information like our age, our interests, and groups we are a part of, as well as our age and pictures of ourselves.
+
 > I feel fairly comfortable With my PII exposure due to the fact that I didn't share any information that could pose a threat to my safety or anything that's not able to be found with minimal work. I didn't share my street address, phone number, or tax records things that would be genuinely exposing. 
+
 > A good password can be generated randomly that way someone can't figure it out simply by knowing you personally. A good password is also lengthier in length. A single word or short string of numbers is not secure. 
-> > Another step that can assist in authentication is two-step authentication. Requiring a second password that is sent to a separate device. That no one else has access to.
+
+> Another step that can assist in authentication is two-step authentication. Requiring a second password that is sent to a separate device. That no one else has access to.
+
 > Symmetric encryption is encrypted and decrypted with the same key. However asymmetric encryption is encrypted with one key and decrypted with another.
+
 > A phasing scheme I learned the hard way was when my grandmother used to play these sketchy "Facebook" prize game. Where you spun a wheel to win a prize, however of course you needed to log in to claim your prize. Many other schemes consist of luring people in with flashy items and then using people's materialistic desires to fog over their common sense and deliver PII.
 
 
