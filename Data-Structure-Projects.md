@@ -10,3 +10,9 @@ Code snippet from animation [code](https://github.com/SimonBrunzell/dataStructTr
 Snippet for [code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/RateMenu.py), showing users initial options in the menu, which leads to submenus which will eventually be used to act as a page's setting
 
 ![image](https://user-images.githubusercontent.com/89166899/158248063-bafca101-0abf-404b-9734-c15e4db0db8e.png)
+
+## Previous Material
+### Swap
+[code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/swap.py)
+### Matrix
+[code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/matrix.py)
