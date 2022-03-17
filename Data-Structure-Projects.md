@@ -16,3 +16,12 @@ Snippet for [code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/Rat
 [code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/swap.py)
 ### Matrix
 [code](https://github.com/SimonBrunzell/dataStructTri3/blob/main/matrix.py)
+
+# Week 1
+
+### Info DB
+Code Snippet from showing a dictionary, containing a sub-list of a students classes, as well as a while loop, which will print all of the students classes 
+
+
+### Fibonacci 
+A piece of code containing a tester function, which insures that the user, only inputs positive values, as well as values greater than 2 to insure that the sequence is something of substance
